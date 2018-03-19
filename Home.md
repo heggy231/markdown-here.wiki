@@ -14,9 +14,8 @@ Note that there is also a [Cheatsheet specific to Markdown Here](./Markdown-Here
 [Inline HTML](#html)  
 [Horizontal Rule](#hr)  
 [Line Breaks](#lines)  
-[YouTube Videos](#videos)
-[Line Breaks](#lines)  
-[YouTube Videos](#videos)
+[YouTube Videos](#videos)  
+[Emoji](#emoji)  
 
 <a name="headers"/>
 
